@@ -1,0 +1,9 @@
+I wanted to make a “Where is Waldo” game but within the context of the caste system in India. This game is connected to my MS1 Final project, where I express my views and gaze through layers to tell a story. This game also talks about three aspects of caste discrimination in India through the three levels of gameplay.
+
+The lvl 1 highlights how the talents, skills, and traditions of the “untouchables” are among many that lose meaning and identity because of discrimination. Similarly, Lvl 2 talks about access to education, which was denied for many years and still exists in different forms within the Indian education system (lack of opportunity). Lvl 3 talks about capitalism that exists because of the hierarchical system that has persisted.
+
+The game structure is inspired by “Where is Waldo.” I also found that the game requires particular attention to visual cues. This is interesting because, in the setup of the caste system as well, multiple visual cues exist to identify someone’s caste. This cultural quality made me want to explore this form in a game.
+
+I also explored a bit of narrative gameplay with the banners that appear between levels, along with error cards that appear if you pick the wrong emoji.
+
+Using emojis helped me turn these symbols of art, skill, education, and spatial segregation into more universal icons.
